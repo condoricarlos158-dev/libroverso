@@ -1,0 +1,1278 @@
+[
+  {
+    "id": "p1",
+    "slug": "cien-anos-de-soledad",
+    "name": "Cien años de soledad",
+    "brand": "Gabriel García Márquez",
+    "category": "literatura",
+    "price": 120,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 4,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780307474728-L.jpg?default=false"
+    ],
+    "description": "La saga de la familia Buendía en Macondo. Una de las novelas más importantes de la literatura en español.",
+    "rating": 4.2,
+    "reviews": 20,
+    "featured": true,
+    "active": true
+  },
+  {
+    "id": "p2",
+    "slug": "don-quijote-de-la-mancha",
+    "name": "Don Quijote de la Mancha",
+    "brand": "Miguel de Cervantes",
+    "category": "literatura",
+    "price": 150,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 9,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780060934347-L.jpg?default=false"
+    ],
+    "description": "Las aventuras del caballero que confundía molinos con gigantes. La primera gran novela moderna.",
+    "rating": 4.9,
+    "reviews": 57,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p3",
+    "slug": "el-principito",
+    "name": "El principito",
+    "brand": "Antoine de Saint-Exupéry",
+    "category": "literatura",
+    "price": 70,
+    "oldPrice": null,
+    "badge": "Más vendido",
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 14,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780156012195-L.jpg?default=false"
+    ],
+    "description": "Un cuento breve y profundo sobre la amistad, el amor y lo que de verdad importa. Para todas las edades.",
+    "rating": 4.8,
+    "reviews": 94,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p4",
+    "slug": "crimen-y-castigo",
+    "name": "Crimen y castigo",
+    "brand": "Fiódor Dostoievski",
+    "category": "literatura",
+    "price": 110,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 19,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780143107637-L.jpg?default=false"
+    ],
+    "description": "Un joven estudiante comete un crimen y lucha con su conciencia. Un clásico del drama psicológico.",
+    "rating": 4.7,
+    "reviews": 131,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p5",
+    "slug": "orgullo-y-prejuicio",
+    "name": "Orgullo y prejuicio",
+    "brand": "Jane Austen",
+    "category": "literatura",
+    "price": 85,
+    "oldPrice": 100,
+    "badge": "Oferta",
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 24,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780141439518-L.jpg?default=false"
+    ],
+    "description": "Elizabeth Bennet y el señor Darcy en la novela romántica más querida de la literatura inglesa.",
+    "rating": 4.6,
+    "reviews": 168,
+    "featured": true,
+    "active": true
+  },
+  {
+    "id": "p6",
+    "slug": "dracula",
+    "name": "Drácula",
+    "brand": "Bram Stoker",
+    "category": "literatura",
+    "price": 90,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 7,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780141439846-L.jpg?default=false"
+    ],
+    "description": "La novela original del conde vampiro. Terror gótico que sigue vigente más de cien años después.",
+    "rating": 4.5,
+    "reviews": 205,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p7",
+    "slug": "frankenstein",
+    "name": "Frankenstein",
+    "brand": "Mary Shelley",
+    "category": "literatura",
+    "price": 80,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 12,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780141439471-L.jpg?default=false"
+    ],
+    "description": "El científico que creó vida y no supo cuidarla. Considerada la primera novela de ciencia ficción.",
+    "rating": 4.4,
+    "reviews": 242,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p8",
+    "slug": "moby-dick",
+    "name": "Moby Dick",
+    "brand": "Herman Melville",
+    "category": "literatura",
+    "price": 100,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 17,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780142437247-L.jpg?default=false"
+    ],
+    "description": "La obsesión del capitán Ahab por cazar a la ballena blanca. Aventura y reflexión en alta mar.",
+    "rating": 4.3,
+    "reviews": 279,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p9",
+    "slug": "la-odisea",
+    "name": "La Odisea",
+    "brand": "Homero",
+    "category": "literatura",
+    "price": 95,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 22,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780140268867-L.jpg?default=false"
+    ],
+    "description": "El largo viaje de Ulises de vuelta a casa. La gran epopeya de la antigua Grecia.",
+    "rating": 4.2,
+    "reviews": 316,
+    "featured": true,
+    "active": true
+  },
+  {
+    "id": "p10",
+    "slug": "los-hermanos-karamazov",
+    "name": "Los hermanos Karamazov",
+    "brand": "Fiódor Dostoievski",
+    "category": "literatura",
+    "price": 160,
+    "oldPrice": 180,
+    "badge": "Oferta",
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 5,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780374528379-L.jpg?default=false"
+    ],
+    "description": "Tres hermanos, un padre y un crimen. Una obra sobre la fe, la duda y la libertad.",
+    "rating": 4.9,
+    "reviews": 353,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p11",
+    "slug": "harry-potter-y-la-piedra-filosofal",
+    "name": "Harry Potter y la piedra filosofal",
+    "brand": "J. K. Rowling",
+    "category": "fantasia",
+    "price": 130,
+    "oldPrice": null,
+    "badge": "Más vendido",
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 10,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9788478884452-L.jpg?default=false"
+    ],
+    "description": "Harry descubre que es mago y entra a Hogwarts. El inicio de la saga más popular de los últimos años.",
+    "rating": 4.8,
+    "reviews": 390,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p12",
+    "slug": "el-hobbit",
+    "name": "El hobbit",
+    "brand": "J. R. R. Tolkien",
+    "category": "fantasia",
+    "price": 110,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 0,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780547928227-L.jpg?default=false"
+    ],
+    "description": "Bilbo Bolsón sale de su cómoda casa rumbo a una aventura con enanos y un dragón.",
+    "rating": 4.7,
+    "reviews": 47,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p13",
+    "slug": "el-senor-de-los-anillos",
+    "name": "El señor de los anillos",
+    "brand": "J. R. R. Tolkien",
+    "category": "fantasia",
+    "price": 220,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 20,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780544003415-L.jpg?default=false"
+    ],
+    "description": "La gran epopeya de la Tierra Media: un anillo, una compañía y una misión para salvar el mundo.",
+    "rating": 4.6,
+    "reviews": 84,
+    "featured": true,
+    "active": true
+  },
+  {
+    "id": "p14",
+    "slug": "juego-de-tronos",
+    "name": "Juego de tronos",
+    "brand": "George R. R. Martin",
+    "category": "fantasia",
+    "price": 140,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 25,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780553593716-L.jpg?default=false"
+    ],
+    "description": "Casas nobles que luchan por el Trono de Hierro. Intriga, política y fantasía para adultos.",
+    "rating": 4.5,
+    "reviews": 121,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p15",
+    "slug": "los-juegos-del-hambre",
+    "name": "Los juegos del hambre",
+    "brand": "Suzanne Collins",
+    "category": "fantasia",
+    "price": 95,
+    "oldPrice": null,
+    "badge": "Nuevo",
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 8,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780439023528-L.jpg?default=false"
+    ],
+    "description": "Katniss se ofrece para participar en un juego mortal. Acción y emoción de principio a fin.",
+    "rating": 4.4,
+    "reviews": 158,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p16",
+    "slug": "las-cronicas-de-narnia",
+    "name": "Las crónicas de Narnia",
+    "brand": "C. S. Lewis",
+    "category": "fantasia",
+    "price": 150,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 13,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780064471190-L.jpg?default=false"
+    ],
+    "description": "Siete aventuras en un mundo mágico al que se llega por un armario.",
+    "rating": 4.3,
+    "reviews": 195,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p17",
+    "slug": "el-alquimista",
+    "name": "El alquimista",
+    "brand": "Paulo Coelho",
+    "category": "fantasia",
+    "price": 90,
+    "oldPrice": null,
+    "badge": "Más vendido",
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 18,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780062315007-L.jpg?default=false"
+    ],
+    "description": "Santiago, un joven pastor, viaja a Egipto en busca de su tesoro y de su destino.",
+    "rating": 4.2,
+    "reviews": 232,
+    "featured": true,
+    "active": true
+  },
+  {
+    "id": "p18",
+    "slug": "el-codigo-da-vinci",
+    "name": "El código Da Vinci",
+    "brand": "Dan Brown",
+    "category": "fantasia",
+    "price": 105,
+    "oldPrice": 125,
+    "badge": "Oferta",
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 23,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780307474278-L.jpg?default=false"
+    ],
+    "description": "Un misterio lleno de símbolos, arte y secretos escondidos durante siglos. Muy difícil de soltar.",
+    "rating": 4.9,
+    "reviews": 269,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p19",
+    "slug": "it-eso",
+    "name": "It (Eso)",
+    "brand": "Stephen King",
+    "category": "fantasia",
+    "price": 170,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 6,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9781501142970-L.jpg?default=false"
+    ],
+    "description": "Siete amigos enfrentan a un payaso que despierta cada 27 años. Terror de Stephen King.",
+    "rating": 4.8,
+    "reviews": 306,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p20",
+    "slug": "el-sabueso-de-los-baskerville",
+    "name": "El sabueso de los Baskerville",
+    "brand": "Arthur Conan Doyle",
+    "category": "fantasia",
+    "price": 60,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 11,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780486282145-L.jpg?default=false"
+    ],
+    "description": "Sherlock Holmes investiga una maldición y un perro fantasma en los páramos.",
+    "rating": 4.7,
+    "reviews": 343,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p21",
+    "slug": "breve-historia-del-tiempo",
+    "name": "Breve historia del tiempo",
+    "brand": "Stephen Hawking",
+    "category": "ciencia",
+    "price": 115,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 16,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780553380163-L.jpg?default=false"
+    ],
+    "description": "Del Big Bang a los agujeros negros explicado para todos, sin fórmulas complicadas.",
+    "rating": 4.6,
+    "reviews": 380,
+    "featured": true,
+    "active": true
+  },
+  {
+    "id": "p22",
+    "slug": "cosmos",
+    "name": "Cosmos",
+    "brand": "Carl Sagan",
+    "category": "ciencia",
+    "price": 120,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 21,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780345539434-L.jpg?default=false"
+    ],
+    "description": "Un viaje por el universo y la historia de la ciencia contado de forma apasionante.",
+    "rating": 4.5,
+    "reviews": 37,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p23",
+    "slug": "el-universo-elegante",
+    "name": "El universo elegante",
+    "brand": "Brian Greene",
+    "category": "ciencia",
+    "price": 130,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 0,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780393338102-L.jpg?default=false"
+    ],
+    "description": "La teoría de cuerdas y las grandes ideas de la física moderna explicadas con claridad.",
+    "rating": 4.4,
+    "reviews": 74,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p24",
+    "slug": "el-enigma-de-fermat",
+    "name": "El enigma de Fermat",
+    "brand": "Simon Singh",
+    "category": "ciencia",
+    "price": 105,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 9,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780385493628-L.jpg?default=false"
+    ],
+    "description": "La historia real del problema matemático que tardó 358 años en resolverse.",
+    "rating": 4.3,
+    "reviews": 111,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p25",
+    "slug": "los-elementos-de-euclides",
+    "name": "Los elementos de Euclides",
+    "brand": "Euclides",
+    "category": "ciencia",
+    "price": 140,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 14,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780486600888-L.jpg?default=false"
+    ],
+    "description": "La base de la geometría. Un libro de matemática que se usa desde hace más de 2000 años.",
+    "rating": 4.2,
+    "reviews": 148,
+    "featured": true,
+    "active": true
+  },
+  {
+    "id": "p26",
+    "slug": "calculo-de-una-variable",
+    "name": "Cálculo de una variable",
+    "brand": "James Stewart",
+    "category": "ciencia",
+    "price": 350,
+    "oldPrice": 400,
+    "badge": "Universitario",
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 19,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9781285740621-L.jpg?default=false"
+    ],
+    "description": "El libro de cálculo más usado en universidades: límites, derivadas e integrales con muchos ejercicios.",
+    "rating": 4.9,
+    "reviews": 185,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p27",
+    "slug": "godel-escher-bach",
+    "name": "Gödel, Escher, Bach",
+    "brand": "Douglas Hofstadter",
+    "category": "ciencia",
+    "price": 210,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 24,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780465026562-L.jpg?default=false"
+    ],
+    "description": "Lógica, matemática, arte y música unidos en un libro para mentes curiosas. Ganó el Pulitzer.",
+    "rating": 4.8,
+    "reviews": 222,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p28",
+    "slug": "clean-code",
+    "name": "Clean Code",
+    "brand": "Robert C. Martin",
+    "category": "ciencia",
+    "price": 230,
+    "oldPrice": null,
+    "badge": "Programación",
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 7,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780132350884-L.jpg?default=false"
+    ],
+    "description": "La guía clásica para escribir código limpio y fácil de mantener. Para quienes aprenden a programar.",
+    "rating": 4.7,
+    "reviews": 259,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p29",
+    "slug": "el-diablo-de-los-numeros",
+    "name": "El diablo de los números",
+    "brand": "Hans Magnus Enzensberger",
+    "category": "ciencia",
+    "price": 95,
+    "oldPrice": null,
+    "badge": "Nuevo",
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 12,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780805062014-L.jpg?default=false"
+    ],
+    "description": "Un chico odia la matemática hasta que un diablo le enseña lo divertida que puede ser.",
+    "rating": 4.6,
+    "reviews": 296,
+    "featured": true,
+    "active": true
+  },
+  {
+    "id": "p30",
+    "slug": "sapiens",
+    "name": "Sapiens",
+    "brand": "Yuval Noah Harari",
+    "category": "historia",
+    "price": 160,
+    "oldPrice": null,
+    "badge": "Más vendido",
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 17,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780062316110-L.jpg?default=false"
+    ],
+    "description": "De animales insignificantes a dueños del planeta: la historia de la humanidad en un solo libro.",
+    "rating": 4.5,
+    "reviews": 333,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p31",
+    "slug": "el-diario-de-ana-frank",
+    "name": "El diario de Ana Frank",
+    "brand": "Ana Frank",
+    "category": "historia",
+    "price": 75,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 22,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780553296983-L.jpg?default=false"
+    ],
+    "description": "El testimonio real de una niña escondida durante la Segunda Guerra Mundial.",
+    "rating": 4.4,
+    "reviews": 370,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p32",
+    "slug": "maus",
+    "name": "Maus",
+    "brand": "Art Spiegelman",
+    "category": "historia",
+    "price": 140,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 5,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780679406419-L.jpg?default=false"
+    ],
+    "description": "Novela gráfica ganadora del Pulitzer sobre el Holocausto contado con ratones y gatos.",
+    "rating": 4.3,
+    "reviews": 27,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p33",
+    "slug": "el-arte-de-la-guerra",
+    "name": "El arte de la guerra",
+    "brand": "Sun Tzu",
+    "category": "historia",
+    "price": 65,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 10,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9781599869773-L.jpg?default=false"
+    ],
+    "description": "El tratado de estrategia más famoso de la historia, aplicable a negocios y a la vida.",
+    "rating": 4.2,
+    "reviews": 64,
+    "featured": true,
+    "active": true
+  },
+  {
+    "id": "p34",
+    "slug": "pedagogia-del-oprimido",
+    "name": "Pedagogía del oprimido",
+    "brand": "Paulo Freire",
+    "category": "historia",
+    "price": 120,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 0,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9781501314131-L.jpg?default=false"
+    ],
+    "description": "Una obra clave sobre educación, libertad y sociedad en América Latina.",
+    "rating": 4.9,
+    "reviews": 101,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p35",
+    "slug": "padre-rico-padre-pobre",
+    "name": "Padre rico, padre pobre",
+    "brand": "Robert Kiyosaki",
+    "category": "superacion",
+    "price": 90,
+    "oldPrice": null,
+    "badge": "Más vendido",
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 20,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9781612680194-L.jpg?default=false"
+    ],
+    "description": "Lo que los ricos enseñan a sus hijos sobre el dinero. Educación financiera sencilla.",
+    "rating": 4.8,
+    "reviews": 138,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p36",
+    "slug": "habitos-atomicos",
+    "name": "Hábitos atómicos",
+    "brand": "James Clear",
+    "category": "superacion",
+    "price": 125,
+    "oldPrice": null,
+    "badge": "Nuevo",
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 25,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg?default=false"
+    ],
+    "description": "Cómo cambiar tu vida con pequeños hábitos diarios. Práctico y muy fácil de leer.",
+    "rating": 4.7,
+    "reviews": 175,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p37",
+    "slug": "los-7-habitos-de-la-gente-altamente-efectiva",
+    "name": "Los 7 hábitos de la gente altamente efectiva",
+    "brand": "Stephen R. Covey",
+    "category": "superacion",
+    "price": 110,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 8,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9781982137274-L.jpg?default=false"
+    ],
+    "description": "Siete principios para ser más productivo y organizar mejor tu tiempo y tus metas.",
+    "rating": 4.6,
+    "reviews": 212,
+    "featured": true,
+    "active": true
+  },
+  {
+    "id": "p38",
+    "slug": "piense-y-hagase-rico",
+    "name": "Piense y hágase rico",
+    "brand": "Napoleon Hill",
+    "category": "superacion",
+    "price": 85,
+    "oldPrice": 100,
+    "badge": "Oferta",
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 13,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9781585424337-L.jpg?default=false"
+    ],
+    "description": "Un clásico sobre mentalidad, disciplina y éxito basado en entrevistas a grandes empresarios.",
+    "rating": 4.5,
+    "reviews": 249,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p39",
+    "slug": "el-poder-del-ahora",
+    "name": "El poder del ahora",
+    "brand": "Eckhart Tolle",
+    "category": "superacion",
+    "price": 95,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 18,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9781577314806-L.jpg?default=false"
+    ],
+    "description": "Una guía para vivir el presente, reducir el estrés y encontrar calma.",
+    "rating": 4.4,
+    "reviews": 286,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p40",
+    "slug": "pensar-rapido-pensar-despacio",
+    "name": "Pensar rápido, pensar despacio",
+    "brand": "Daniel Kahneman",
+    "category": "superacion",
+    "price": 150,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 23,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780374533557-L.jpg?default=false"
+    ],
+    "description": "Cómo funciona realmente tu mente al decidir. Del premio Nobel de Economía.",
+    "rating": 4.3,
+    "reviews": 323,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p41",
+    "slug": "alicia-en-el-pais-de-las-maravillas",
+    "name": "Alicia en el país de las maravillas",
+    "brand": "Lewis Carroll",
+    "category": "infantiles",
+    "price": 65,
+    "oldPrice": null,
+    "badge": null,
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 6,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780141439761-L.jpg?default=false"
+    ],
+    "description": "Alicia sigue a un conejo blanco y cae en un mundo lleno de personajes extraños.",
+    "rating": 4.2,
+    "reviews": 360,
+    "featured": true,
+    "active": true
+  },
+  {
+    "id": "p42",
+    "slug": "matilda",
+    "name": "Matilda",
+    "brand": "Roald Dahl",
+    "category": "infantiles",
+    "price": 70,
+    "oldPrice": null,
+    "badge": "Más vendido",
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 11,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780142410370-L.jpg?default=false"
+    ],
+    "description": "Una niña genio con poderes especiales se enfrenta a la terrible directora Trunchbull.",
+    "rating": 4.9,
+    "reviews": 397,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p43",
+    "slug": "charlie-y-la-fabrica-de-chocolate",
+    "name": "Charlie y la fábrica de chocolate",
+    "brand": "Roald Dahl",
+    "category": "infantiles",
+    "price": 70,
+    "oldPrice": 85,
+    "badge": "Oferta",
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 16,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780142410318-L.jpg?default=false"
+    ],
+    "description": "Charlie gana una visita a la fábrica de chocolate más increíble del mundo.",
+    "rating": 4.8,
+    "reviews": 54,
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": "p44",
+    "slug": "diario-de-greg",
+    "name": "Diario de Greg",
+    "brand": "Jeff Kinney",
+    "category": "infantiles",
+    "price": 80,
+    "oldPrice": null,
+    "badge": "Nuevo",
+    "colors": [
+      {
+        "name": "Único",
+        "hex": "#b45309"
+      }
+    ],
+    "sizes": [
+      "Tapa blanda",
+      "Tapa dura"
+    ],
+    "stock": 21,
+    "images": [
+      "https://covers.openlibrary.org/b/isbn/9780810993136-L.jpg?default=false"
+    ],
+    "description": "Las divertidas desgracias de Greg en el colegio, contadas con dibujos y mucho humor.",
+    "rating": 4.7,
+    "reviews": 91,
+    "featured": false,
+    "active": true
+  }
+]
